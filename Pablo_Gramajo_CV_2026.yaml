@@ -1,0 +1,252 @@
+cv:
+  name: "Pablo Gramajo"
+  location: "San Salvador de Jujuy, Jujuy, Argentina"
+  email: "pdgramajo@gmail.com"
+  phone: "+54 388 4372397"
+  website:
+  social_networks:
+    - network: "LinkedIn"
+      username: "pablo-gramajo"
+    - network: "GitHub"
+      username: "pdgramajo"
+  sections:
+    Profile:
+      - "Dedicated Full-Stack Developer with 11 years of experience. Strong background in React and modern frontend development, with solid backend knowledge. Collaborative, detail-oriented, and continuously focused on improving code quality and user experience."
+    skills:
+      - label: "Frontend (React)"
+        details: |
+          React (Hooks, Redux, Context API, Custom Hooks), Component-driven architecture, state management, controlled forms, reusable UI components, performance optimization, accessibility basics, responsive design, Tailwind CSS, Bootstrap, CSS-in-JS fundamentals
+      - label: "JavaScript & Web"
+        details: |
+          JavaScript (ES6+), TypeScript, ECMAScript, HTML5, CSS3, async/await, REST APIs, client-side rendering, basic understanding of browser internals
+      - label: "Testing & Quality"
+        details: |
+          Component testing mindset, code quality with SonarQube, API testing with Postman, clean and maintainable code practices, testing library for React, enzyme, Jest
+      - label: "Tooling & Workflow"
+        details: |
+          Git, GitHub, Docker (basic usage for frontend), Node.js (dev tooling), Swagger (API contracts), Scrum / Agile environments, Visual Studio Code
+      - label: "AI Productivity"
+        details: |
+          Daily use of ChatGPT and GitHub Copilot for code generation, refactoring, debugging, and documentation
+      - label: "Backend & APIs"
+        details: "C#, .NET Core, RESTful APIs, LINQ, T-SQL; Microsoft SQL Server, PostgreSQL, MongoDB"
+      - label: "Soft Skills"
+        details: "Strong abstraction skills, fast learner, collaborative team player, detail-oriented, open-minded, approachable, helpful, patient, and persistent"
+      - label: "Languages"
+        details: "English (B2)"
+    experience:
+      - company: "Planhopper"
+        position: "Frontend Developer"
+        date:
+        start_date: "2024-07"
+        end_date: "2025-08"
+        location: "Barcelona, Spain"
+        summary:
+        highlights:
+          - "Built and optimized interactive user interfaces using React, JavaScript, and Material UI"
+          - "Implemented unit tests with Jest to ensure code quality and reliability"
+          - "Collaborated closely with designers and backend developers to deliver responsive layouts and improve application performance and user experience"
+      - company: "Endava SRL"
+        position: "Frontend Developer"
+        date:
+        start_date: "2021-06"
+        end_date: "2024-06"
+        location: "Buenos Aires, Argentina"
+        summary:
+        highlights:
+          - "Developed and maintained user interfaces using React, TypeScript, JavaScript, and Material UI"
+          - "Implemented unit testing with Jest and documented components using Storybook"
+          - "Collaborated with cross-functional teams to deliver responsive designs and enhance application performance"
+      - company: "Integra Media SRL"
+        position: "Full Stack Developer"
+        date:
+        start_date: "2014-10"
+        end_date: "2021-06"
+        location: "Salta, Argentina"
+        summary:
+        highlights:
+          - "Specialized in full-stack development using Ember.js, React, and Bootstrap on the frontend"
+          - "Developed backend services using C# and .NET Core"
+          - "Worked closely with multidisciplinary teams to ensure optimal application performance and user experience"
+    projects:
+      - name: "TerraClaim Platform (Connect & Benchmark)"
+        date:
+        start_date:
+        end_date:
+        location:
+        summary: "Enterprise full-stack web platform for the insurance industry, designed to centralize ancillary services and enable market benchmarking for claims and risk management."
+        highlights:
+          - "Developed end-to-end features covering frontend user interfaces and backend integrations"
+          - "Built scalable and reusable UI components for data-heavy dashboards and workflows"
+          - "Collaborated with cross-functional teams to improve performance, data accuracy, and overall user experience"
+      - name: "Alius Health"
+        date:
+        start_date:
+        end_date:
+        location:
+        summary: "Full-stack healthcare system for managing workers’ compensation medications, focused on cost control, transparency, and operational efficiency."
+        highlights:
+          - "Implemented full-stack features for prescription and medication management workflows"
+          - "Worked on frontend interfaces and backend services to ensure data consistency and reliability"
+          - "Optimized critical user flows to improve efficiency in cost-sensitive healthcare processes"
+    education:
+      - institution: "Universidad Nacional de Jujuy (UNJU)"
+        area: "Analista Programador Universitario"
+        start_date: "2011-02"
+        end_date: "2014-03"
+        location: "San Salvador de Jujuy, Jujuy, Argentina"
+        summary: "Software development fundamentals, databases, and object-oriented programming"
+  sort_entries: "none"
+design:
+  theme: "engineeringclassic"
+  page:
+    size: "us-letter"
+    top_margin: "2cm"
+    bottom_margin: "2cm"
+    left_margin: "2cm"
+    right_margin: "2cm"
+    show_page_numbering: false
+    show_last_updated_date: true
+  colors:
+    text: "rgb(0, 0, 0)"
+    name: "rgb(0, 79, 144)"
+    connections: "rgb(0, 79, 144)"
+    section_titles: "rgb(0, 79, 144)"
+    links: "rgb(0, 79, 144)"
+    last_updated_date_and_page_numbering: "rgb(128, 128, 128)"
+  text:
+    font_family: "Raleway"
+    font_size: "10pt"
+    leading: "0.6em"
+    alignment: "justified"
+    date_and_location_column_alignment: "right"
+  links:
+    underline: false
+    use_external_link_icon: false
+  header:
+    name_font_family: "Raleway"
+    name_font_size: "30pt"
+    name_bold: false
+    small_caps_for_name: false
+    photo_width: "3.5cm"
+    vertical_space_between_name_and_connections: "0.7cm"
+    vertical_space_between_connections_and_first_section: "0.7cm"
+    horizontal_space_between_connections: "0.5cm"
+    connections_font_family: "Raleway"
+    separator_between_connections: ""
+    use_icons_for_connections: true
+    use_urls_as_placeholders_for_connections: false
+    make_connections_links: true
+    alignment: "left"
+  section_titles:
+    type: "with-partial-line"
+    font_family: "Raleway"
+    font_size: "1.4em"
+    bold: false
+    small_caps: false
+    line_thickness: "0.5pt"
+    vertical_space_above: "0.5cm"
+    vertical_space_below: "0.3cm"
+  entries:
+    date_and_location_width: "4.15cm"
+    left_and_right_margin: "0.2cm"
+    horizontal_space_between_columns: "0.1cm"
+    vertical_space_between_entries: "1.2em"
+    allow_page_break_in_sections: true
+    allow_page_break_in_entries: true
+    short_second_row: false
+    show_time_spans_in: []
+  highlights:
+    bullet: "•"
+    nested_bullet: "-"
+    top_margin: "0.25cm"
+    left_margin: "0cm"
+    vertical_space_between_highlights: "0.25cm"
+    horizontal_space_between_bullet_and_highlight: "0.5em"
+    summary_left_margin: "0cm"
+  entry_types:
+    one_line_entry:
+      template: "**LABEL:** DETAILS"
+    education_entry:
+      main_column_first_row_template: "**INSTITUTION**, AREA -- LOCATION"
+      degree_column_template: "**DEGREE**"
+      degree_column_width: "1cm"
+      main_column_second_row_template: |-
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column_template: "DATE"
+    normal_entry:
+      main_column_first_row_template: "**NAME** -- **LOCATION**"
+      main_column_second_row_template: |-
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column_template: "DATE"
+    experience_entry:
+      main_column_first_row_template: "**POSITION**, COMPANY -- LOCATION"
+      main_column_second_row_template: |-
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column_template: "DATE"
+    publication_entry:
+      main_column_first_row_template: "**TITLE**"
+      main_column_second_row_template: |-
+        AUTHORS
+        URL (JOURNAL)
+      main_column_second_row_without_journal_template: |-
+        AUTHORS
+        URL
+      main_column_second_row_without_url_template: |-
+        AUTHORS
+        JOURNAL
+      date_and_location_column_template: "DATE"
+locale:
+  language: "en"
+  phone_number_format: "national"
+  page_numbering_template: "NAME - Page PAGE_NUMBER of TOTAL_PAGES"
+  last_updated_date_template: "Last updated in TODAY"
+  date_template: "MONTH_ABBREVIATION YEAR"
+  month: "month"
+  months: "months"
+  year: "year"
+  years: "years"
+  present: "present"
+  to: "–"
+  abbreviations_for_months:
+    - "Jan"
+    - "Feb"
+    - "Mar"
+    - "Apr"
+    - "May"
+    - "June"
+    - "July"
+    - "Aug"
+    - "Sept"
+    - "Oct"
+    - "Nov"
+    - "Dec"
+  full_names_of_months:
+    - "January"
+    - "February"
+    - "March"
+    - "April"
+    - "May"
+    - "June"
+    - "July"
+    - "August"
+    - "September"
+    - "October"
+    - "November"
+    - "December"
+rendercv_settings:
+  date: "2026-01-01"
+  bold_keywords:
+    - "react"
+    - "jest"
+    - "Redux"
+    - "typescript"
+    - "Git"
+    - "node.js"
+    - "docker"
+    - "CSS3"
+    - "11 years"
+  sort_entries: "none"
